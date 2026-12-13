@@ -1,5 +1,10 @@
 # Diffusion & Flow Matching
 
+![Measured results](docs/assets/results.svg)
+
+![Architecture](docs/assets/architecture.svg)
+
+
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/AtillaAiGroup/diffusion-flow-matching/blob/main/notebooks/diffusion_flow_colab.ipynb)
 [![CI](https://github.com/AtillaAiGroup/diffusion-flow-matching/actions/workflows/ci.yml/badge.svg)](https://github.com/AtillaAiGroup/diffusion-flow-matching/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-%E2%89%A53.10-blue)
