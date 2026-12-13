@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "diffusion-flow-matching"
+version = "0.1.0"
+description = "DDPM, DDIM, score matching, rectified flow and classifier-free guidance from scratch in pure-stdlib Python"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "AtillAI" }]
+keywords = ["diffusion", "ddpm", "ddim", "flow-matching", "rectified-flow",
+            "score-matching", "generative-models", "classifier-free-guidance"]
+dependencies = []
+
+[project.scripts]
+diffusion-flow-matching = "diffusion_flow_matching.cli:main"
+
+[project.urls]
+Homepage = "https://atillai.ir"
+Repository = "https://github.com/AtillaAiGroup/diffusion-flow-matching"
+
+[tool.setuptools.packages.find]
+where = ["src"]
