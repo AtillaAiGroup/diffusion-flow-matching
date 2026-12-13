@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img">
+<rect width="1200" height="675" fill="#FFFFFF"/>
+<rect x="0" y="0" width="1200" height="10" fill="#F97316"/>
+<text x="56" y="64" font-family="Inter,Arial,sans-serif" font-size="34" font-weight="700" fill="#1F2937">Diffusion &amp; flow matching — measured MMD²</text>
+<text x="56" y="98" font-family="Inter,Arial,sans-serif" font-size="19" fill="#6B7280">Seed 0 · 4,096 train · 512 samples vs 1,024 held-out</text>
+<text x="300" y="140" text-anchor="middle" font-family="Inter,Arial" font-size="21" font-weight="700" fill="#1F2937">Two moons · MMD² ×10³</text>
+<text x="900" y="140" text-anchor="middle" font-family="Inter,Arial" font-size="21" font-weight="700" fill="#1F2937">Eight Gaussians · MMD² ×10³</text>
+<line x1="230.0" y1="157" x2="230.0" y2="447" stroke="#E5E7EB"/><text x="230.0" y="473" text-anchor="middle" font-family="Inter,Arial" font-size="14" fill="#6B7280">0.0</text>
+<line x1="288.0" y1="157" x2="288.0" y2="447" stroke="#E5E7EB"/><text x="288.0" y="473" text-anchor="middle" font-family="Inter,Arial" font-size="14" fill="#6B7280">3.8</text>
+<line x1="346.0" y1="157" x2="346.0" y2="447" stroke="#E5E7EB"/><text x="346.0" y="473" text-anchor="middle" font-family="Inter,Arial" font-size="14" fill="#6B7280">7.6</text>
+<line x1="404.0" y1="157" x2="404.0" y2="447" stroke="#E5E7EB"/><text x="404.0" y="473" text-anchor="middle" font-family="Inter,Arial" font-size="14" fill="#6B7280">11.4</text>
+<line x1="462.0" y1="157" x2="462.0" y2="447" stroke="#E5E7EB"/><text x="462.0" y="473" text-anchor="middle" font-family="Inter,Arial" font-size="14" fill="#6B7280">15.2</text>
+<line x1="520.0" y1="157" x2="520.0" y2="447" stroke="#E5E7EB"/><text x="520.0" y="473" text-anchor="middle" font-family="Inter,Arial" font-size="14" fill="#6B7280">19.0</text>
+<text x="212" y="199" text-anchor="end" font-family="Inter,Arial" font-size="18" fill="#1F2937">DDPM-200</text>
+<rect x="230.0" y="175" width="33.6" height="30" rx="7" fill="#FDBA74"/>
+<text x="273.6" y="197" text-anchor="start" font-family="Inter,Arial" font-size="17" font-weight="700" fill="#1F2937">2.2</text>
+<text x="212" y="257" text-anchor="end" font-family="Inter,Arial" font-size="18" fill="#1F2937">DDIM-20</text>
+<rect x="230.0" y="233" width="27.5" height="30" rx="7" fill="#EA580C"/>
+<text x="267.5" y="255" text-anchor="start" font-family="Inter,Arial" font-size="17" font-weight="700" fill="#1F2937">1.8</text>
+<text x="212" y="315" text-anchor="end" font-family="Inter,Arial" font-size="18" fill="#1F2937">Langevin</text>
+<rect x="230.0" y="291" width="61.1" height="30" rx="7" fill="#D1D5DB"/>
+<text x="301.1" y="313" text-anchor="start" font-family="Inter,Arial" font-size="17" font-weight="700" fill="#1F2937">4.0</text>
+<text x="212" y="373" text-anchor="end" font-family="Inter,Arial" font-size="18" fill="#1F2937">Flow-5</text>
+<rect x="230.0" y="349" width="132.8" height="30" rx="7" fill="#FDBA74"/>
+<text x="372.8" y="371" text-anchor="start" font-family="Inter,Arial" font-size="17" font-weight="700" fill="#1F2937">8.7</text>
+<text x="212" y="431" text-anchor="end" font-family="Inter,Arial" font-size="18" fill="#1F2937">Reflow-1</text>
+<rect x="230.0" y="407" width="253.4" height="30" rx="7" fill="#FCA5A5"/>
+<text x="493.4" y="429" text-anchor="start" font-family="Inter,Arial" font-size="17" font-weight="700" fill="#1F2937">16.6</text>
+<line x1="820.0" y1="157" x2="820.0" y2="447" stroke="#E5E7EB"/><text x="820.0" y="473" text-anchor="middle" font-family="Inter,Arial" font-size="14" fill="#6B7280">0.0</text>
+<line x1="872.0" y1="157" x2="872.0" y2="447" stroke="#E5E7EB"/><text x="872.0" y="473" text-anchor="middle" font-family="Inter,Arial" font-size="14" fill="#6B7280">2.4</text>
+<line x1="924.0" y1="157" x2="924.0" y2="447" stroke="#E5E7EB"/><text x="924.0" y="473" text-anchor="middle" font-family="Inter,Arial" font-size="14" fill="#6B7280">4.8</text>
+<line x1="976.0" y1="157" x2="976.0" y2="447" stroke="#E5E7EB"/><text x="976.0" y="473" text-anchor="middle" font-family="Inter,Arial" font-size="14" fill="#6B7280">7.2</text>
+<line x1="1028.0" y1="157" x2="1028.0" y2="447" stroke="#E5E7EB"/><text x="1028.0" y="473" text-anchor="middle" font-family="Inter,Arial" font-size="14" fill="#6B7280">9.6</text>
+<line x1="1080.0" y1="157" x2="1080.0" y2="447" stroke="#E5E7EB"/><text x="1080.0" y="473" text-anchor="middle" font-family="Inter,Arial" font-size="14" fill="#6B7280">12.0</text>
+<text x="802" y="199" text-anchor="end" font-family="Inter,Arial" font-size="18" fill="#1F2937">DDPM-200</text>
+<rect x="820.0" y="175" width="4.3" height="30" rx="7" fill="#FDBA74"/>
+<text x="834.3" y="197" text-anchor="start" font-family="Inter,Arial" font-size="17" font-weight="700" fill="#1F2937">0.2</text>
+<text x="802" y="257" text-anchor="end" font-family="Inter,Arial" font-size="18" fill="#1F2937">DDIM-20</text>
+<rect x="820.0" y="233" width="26.0" height="30" rx="7" fill="#FDBA74"/>
+<text x="856.0" y="255" text-anchor="start" font-family="Inter,Arial" font-size="17" font-weight="700" fill="#1F2937">1.2</text>
+<text x="802" y="315" text-anchor="end" font-family="Inter,Arial" font-size="18" fill="#1F2937">Langevin</text>
+<rect x="820.0" y="291" width="41.2" height="30" rx="7" fill="#D1D5DB"/>
+<text x="871.2" y="313" text-anchor="start" font-family="Inter,Arial" font-size="17" font-weight="700" fill="#1F2937">1.9</text>
+<text x="802" y="373" text-anchor="end" font-family="Inter,Arial" font-size="18" fill="#1F2937">Flow-5</text>
+<rect x="820.0" y="349" width="2.2" height="30" rx="7" fill="#EA580C"/>
+<text x="832.2" y="371" text-anchor="start" font-family="Inter,Arial" font-size="17" font-weight="700" fill="#1F2937">0.1</text>
+<text x="802" y="431" text-anchor="end" font-family="Inter,Arial" font-size="18" fill="#1F2937">Flow-1</text>
+<rect x="820.0" y="407" width="234.0" height="30" rx="7" fill="#FCA5A5"/>
+<text x="1064.0" y="429" text-anchor="start" font-family="Inter,Arial" font-size="17" font-weight="700" fill="#1F2937">10.8</text>
+<rect x="56" y="500" width="1088" height="84" rx="16" fill="#FFF7ED"/><text x="600" y="538" text-anchor="middle" font-family="Inter,Arial" font-size="19" fill="#1F2937">Mode coverage 1.00 for every sampler on eight Gaussians · lower MMD² is better</text><text x="600" y="568" text-anchor="middle" font-family="Inter,Arial" font-size="17" fill="#6B7280">Reflow: straightness 0.781 → 0.508 · 1-step sliced-W1 0.213 → 0.139</text>
+<text x="56" y="647" font-family="Inter,Arial,sans-serif" font-size="16" fill="#6B7280">Measured results from README · AtillAI · atillai.ir</text>
+<text x="1144" y="647" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700" fill="#EA580C">AtillAI</text>
+</svg>
